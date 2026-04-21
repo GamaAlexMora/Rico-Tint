@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js"></script>
+  <link rel="icon" type="image/png" href="Images/logoCompleto.png">
+  <link rel="shortcut icon" href="Images/logoCompleto.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+</head>
+
+<body>
+  <header>
+    <div class="container">
+      <a href="index.html" class="logo">
+      <img src="Images/logoCompleto.png" alt="Logo RT"> 
+      </a>
+      <nav>
+        <a href="#SobreNosotros" class="ocultoCelular">Sobre nosotros</a>
+        <a href="#colores-polarizados" class="ocultoCelular">Colores</a>
+        <a href="#contactanos" class="ocultoCelular">Contáctanos</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="hero">
+    <h1>Polariza tu carro</h1>
+    <button  id="btn-contactanos">Contáctanos</button>
+  </section>
+
+  <section id="SobreNosotros">
+    <div class="container">
+      <div class="img-container"></div>
+      <div class="texto">
+        <h2>Sobre nosotros</h2>
+        <p>En Polarizados Monterrey, nos especializamos en mejorar la estética, privacidad y protección de tu vehículo con materiales de alta calidad. Somos un negocio local comprometido con brindar un servicio confiable, rápido y profesional, adaptado a las necesidades de cada cliente.
+          Ofrecemos servicio a domicilio en Monterrey y sus alrededores, para que no tengas que preocuparte por traslados ni tiempos de espera. Llevamos todo lo necesario hasta tu ubicación y realizamos la instalación con el mismo nivel de calidad que en taller.
+          Nuestro objetivo es que tu auto no solo luzca mejor, sino que también esté protegido contra el calor y los rayos solares, garantizando comodidad y durabilidad en cada trabajo.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="colores-polarizados">
+    <div class="container">
+      <h2>Nuestros colores</h2>
+      <div class="colores">
+        <div class="slide">
+          <h3>Negro</h3>
+          <p>Descripcion del color</p>
+        </div>
+        <div class="slide">
+          <h3>Azul</h3>
+          <p>Descripcion del color</p>
+        </div>
+        <div class="slide">
+          <h3>Gris</h3>
+          <p>Descripcion del color</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contactanos">
+  <h2>Contáctanos</h2>
+
+  <form class="formulario"
+        action="https://formsubmit.co/alexgmty2020@gmail.com"
+        method="POST">
+    
+    <div class="input-group">
+      
+      <label for="name">Nombre</label>
+      <input type="text" id="name" name="name" placeholder="Tu nombre" required>
+
+      <label for="phone">Teléfono</label>
+      <input type="tel" id="phone" name="phone" placeholder="Tu teléfono" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="Tu email" required>
+
+      <label for="calle">Calle y número</label>
+      <input type="text" id="calle" name="calle" placeholder="Dirección">
+
+      <label for="colonia">Colonia</label>
+      <input type="text" id="colonia" name="colonia" placeholder="Colonia">
+
+      <label for="message">Mensaje</label>
+      <textarea id="message" name="message" placeholder="Escribe tu mensaje"></textarea>
+
+      <input type="hidden" name="_captcha" value="false">
+
+      <div class="g-recaptcha" data-sitekey="6LeY_cEsAAAAADZeIDc8GAZZiJ_EP47ofvdOH7GJ"></div>
+      <input type="hidden" name="_next" value="https://rico-tint.web.app/correoEnviado.html">
+      <button type="submit" id="boton_enviar">Enviar</button>
+
+      <p class="legal">
+        Al enviar aceptas nuestro <a href="privacidad.html">Aviso de Privacidad</a>
+      </p>
+
+    </div>
+  </form>
+</section>
+
+  <footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-brand">
+      <h3>Rico Tint</h3>
+      <p>Calidad y confianza a la puerta de tu casa</p>
+    </div>
+
+    <div class="footer-social">
+      <h4>Nuestras redes</h4>
+      <div class="redes">
+        <a href="https://wa.me/521XXXXXXXXXX" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="https://instagram.com/tuusuario" target="_blank">
+        <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://facebook.com/tuusuario" target="_blank">
+        <i class="fab fa-facebook"></i>
+        </a>
+        <a href="mailto:correo@tudominio.com">
+        <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 Rico Tint | <a href="privacidad.html">Aviso de Privacidad</a></p>
+  </div>
+</footer>
+</body>
+
+</html>
