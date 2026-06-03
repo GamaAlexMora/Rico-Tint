@@ -373,6 +373,29 @@ textarea {
   .footer-brand p {
     max-width: 250px;
   }
+
+      .trabajos {
+        padding: 60px 5%;
+    }
+
+    .galeria {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .trabajos h1 {
+        font-size: 2rem;
+        margin-bottom: 30px;
+    }
+
+    .card img {
+        height: 250px;
+    }
+
+    .tag {
+        font-size: 0.8rem;
+        padding: 6px 12px;
+    }
 }
 
 .polarizados {
