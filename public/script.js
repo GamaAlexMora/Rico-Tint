@@ -9,7 +9,7 @@ document.addEventListener("DOMContentLoaded", function() {
 
 document.addEventListener("DOMContentLoaded", function () {
     document.getElementById("btn-inicio").addEventListener("click", function () {
-        window.location.href = "index.html";
+        window.location.href = "https://ricotint.com";
     });
 });
 
